@@ -1,7 +1,6 @@
 # Muhammad Nabil — Internship Portfolio
 
-A single-page internship portfolio built from `PRD.md`, with seven chapters, a
-scroll-tracking sidebar and accessible accordions.
+A single-page internship portfolio.
 
 Built with Vite, React, TypeScript and Tailwind CSS v4.
 
