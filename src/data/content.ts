@@ -57,6 +57,7 @@ export interface Project {
   tone: 'tan' | 'sage'
   fields: ProjectField[]
   note?: string
+  repoUrl?: string
 }
 
 export interface Quality {
@@ -100,6 +101,7 @@ export const ui = {
   skipToContent: 'Skip to content',
   imageSlot: 'Image slot',
   caseStudy: 'Read the case study',
+  viewRepo: 'View on GitHub',
 }
 
 export const nav: NavItem[] = [
@@ -262,6 +264,8 @@ export const projects = {
         src: 'images/emenoxr-1.jpg',
         alt: 'EmeNoxr emergency monitoring dashboard',
       },
+      repoUrl:
+        'https://github.com/nabilisa24/EmeNoxr-Emergency-Notification',
       tone: 'tan',
       fields: [
         {
@@ -307,6 +311,7 @@ export const projects = {
         alt: 'The Price Observatory homepage',
         position: 'top',
       },
+      repoUrl: 'https://github.com/nabilisa24/price-observatory',
       tone: 'sage',
       fields: [
         {
@@ -401,12 +406,12 @@ export const qualities = {
       },
       {
         meta: 'Negeri Sembilan',
-        title: 'Cabaran Inovasi Pintar',
+        title: 'Bengkel Cabaran Inovasi Pintar',
         example:
-          'Facilitator, Cabaran Inovasi Pintar, Negeri Sembilan state level',
+          'Facilitator, Bengkel Cabaran Inovasi Pintar, Negeri Sembilan state level',
         image: {
           src: 'images/certificates/cabaran-negeri-sembilan.jpg',
-          alt: 'Muhammad Nabil facilitating students at Cabaran Inovasi Pintar, Negeri Sembilan',
+          alt: 'Muhammad Nabil facilitating students at Bengkel Cabaran Inovasi Pintar, Negeri Sembilan',
         },
       },
     ] satisfies Quality[],

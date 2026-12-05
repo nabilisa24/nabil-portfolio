@@ -21,6 +21,18 @@ export function ProjectCard({ project }: { project: Project }) {
         </h3>
         <p className="mt-4 text-sm leading-6 text-ink/75">{project.summary}</p>
 
+        {project.repoUrl && (
+          <a
+            href={project.repoUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-5 inline-flex items-center gap-2 self-start text-[10px] font-semibold uppercase tracking-[0.2em] text-forest underline decoration-forest/30 underline-offset-4 transition-colors hover:decoration-forest"
+          >
+            {ui.viewRepo}
+            <span aria-hidden="true">↗</span>
+          </a>
+        )}
+
         <div className="pt-7">
           <Accordion title={ui.caseStudy}>
             <dl className="space-y-4">
